@@ -1,0 +1,191 @@
+Вот полный код модальных окон из вашего index.html, который нужно вставить вместо комментариев:
+
+1. Модальное окно авторизации (authModal):
+html
+<div class="modal" id="authModal">
+    <div class="modal-content">
+        <div class="modal-close-btn">
+            <i class="fas fa-times"></i>
+        </div>
+        <div class="auth-modal-container">
+            <div class="auth-modal-left">
+                <div class="auth-logo">
+                    <img src="images/logo-white.png" alt="Аэротехника">
+                </div>
+                <h3>Добро пожаловать!</h3>
+                <p>Войдите в свой аккаунт, чтобы получить доступ к персональным скидкам и отслеживать заказы.</p>
+                <div class="auth-features">
+                    <div class="feature-item">
+                        <i class="fas fa-tag"></i>
+                        <span>Персональные скидки</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Отслеживание заказов</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-heart"></i>
+                        <span>Избранные товары</span>
+                    </div>
+                </div>
+            </div>
+            <div class="auth-modal-right">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-tab="login">Вход</button>
+                    <button class="auth-tab" data-tab="register">Регистрация</button>
+                </div>
+                <form id="loginForm" class="auth-form active">
+                    <div class="form-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Пароль" required>
+                    </div>
+                    <button type="submit" class="btn btn-gradient">Войти</button>
+                    <div class="auth-footer">
+                        <a href="#" class="switch-tab" data-tab="register">Ещё нет аккаунта? Зарегистрируйтесь</a>
+                    </div>
+                </form>
+                <form id="registerForm" class="auth-form">
+                    <div class="form-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Имя" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Пароль" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Повторите пароль" required>
+                    </div>
+                    <button type="submit" class="btn btn-gradient">Зарегистрироваться</button>
+                    <div class="auth-footer">
+                        <a href="#" class="switch-tab" data-tab="login">Уже есть аккаунт? Войдите</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+2. Модальное окно обратного звонка (callbackModal):
+html
+<div class="modal" id="callbackModal">
+    <div class="modal-content">
+        <div class="modal-close-btn">
+            <i class="fas fa-times"></i>
+        </div>
+        <h2 class="modal-title">Заказать звонок</h2>
+        <form class="callback-form">
+            <div class="form-group">
+                <i class="fas fa-user"></i>
+                <input type="text" placeholder="Ваше имя" required>
+            </div>
+            <div class="form-group">
+                <i class="fas fa-phone-alt"></i>
+                <input type="tel" placeholder="Телефон" required>
+            </div>
+            <div class="form-group">
+                <i class="fas fa-clock"></i>
+                <select>
+                    <option value="" disabled selected>Удобное время</option>
+                    <option value="9-12">9:00 - 12:00</option>
+                    <option value="12-15">12:00 - 15:00</option>
+                    <option value="15-18">15:00 - 18:00</option>
+                    <option value="18-21">18:00 - 21:00</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-gradient">Заказать звонок</button>
+        </form>
+    </div>
+</div>
+3. Модальное окно корзины (cartModal):
+html
+<div class="modal" id="cartModal">
+    <div class="modal-content">
+        <div class="modal-close-btn">
+            <i class="fas fa-times"></i>
+        </div>
+        <h2 class="modal-title">Ваша корзина</h2>
+        <div class="cart-content">
+            <div class="cart-items" id="cartItems">
+                <!-- Товары будут добавлены через JavaScript -->
+            </div>
+            <div class="cart-summary" id="cartSummary">
+                <div class="summary-row">
+                    <span>Товары:</span>
+                    <span class="subtotal-price">0 ?</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <span>Бесплатно</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Итого:</span>
+                    <span class="total-price">0 ?</span>
+                </div>
+                <button class="btn btn-gradient btn-checkout">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+</div>
+Где нужно разместить этот код:
+Вставьте эти блоки кода в следующие файлы вместо соответствующих комментариев:
+
+В catalog.html:
+
+html
+<!-- Модальные окна -->
+<div class="modal" id="authModal">
+    <!-- Вставленный код authModal -->
+</div>
+
+<div class="modal" id="callbackModal">
+    <!-- Вставленный код callbackModal -->
+</div>
+
+<div class="modal" id="cartModal">
+    <!-- Вставленный код cartModal -->
+</div>
+В about.html:
+
+html
+<!-- Модальные окна -->
+<div class="modal" id="authModal">
+    <!-- Вставленный код authModal -->
+</div>
+
+<div class="modal" id="callbackModal">
+    <!-- Вставленный код callbackModal -->
+</div>
+
+<div class="modal" id="cartModal">
+    <!-- Вставленный код cartModal -->
+</div>
+В services.html:
+
+html
+<!-- Модальные окна -->
+<div class="modal" id="authModal">
+    <!-- Вставленный код authModal -->
+</div>
+
+<div class="modal" id="callbackModal">
+    <!-- Вставленный код callbackModal -->
+</div>
+
+<div class="modal" id="cartModal">
+    <!-- Вставленный код cartModal -->
+</div>
+Важные примечания:
+Убедитесь, что все модальные окна находятся перед закрывающим тегом </body> в каждом HTML-файле.
+
+Проверьте, что все необходимые стили для модальных окон уже присутствуют в вашем styles.css (они должны быть там, так как вы используете те же классы, что и в index.html).
+
+Функционал работы модальных окон (открытие/закрытие, обработка форм) уже реализован в вашем script.js.

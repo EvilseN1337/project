@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги | Аэротехника | Климатические системы</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top-bar">
+            <div class="container">
+                <div class="top-bar-content">
+                    <div class="header-contacts">
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>8 (800) 123-45-67</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="far fa-clock"></i>
+                            <span>Пн-Пт: 9:00-18:00</span>
+                        </div>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn btn-text" id="authBtn">
+                            <i class="fas fa-user"></i>
+                            <span>Войти</span>
+                        </button>
+                        <div class="cart-btn" id="cartBtn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="Аэротехника" class="logo-img">
+                        <div class="logo-text">
+                            <span>Климатические системы</span>
+                            <span>премиум-класса</span>
+                        </div>
+                    </div>
+                    <nav class="main-nav">
+                        <ul>
+                            <li><a href="index.html" class="nav-link" data-text="Главная">Главная</a></li>
+                            <li><a href="catalog.html" class="nav-link" data-text="Каталог">Каталог</a></li>
+                            <li><a href="services.html" class="nav-link active" data-text="Услуги">Услуги</a></li>
+              
+                            <li><a href="about.html" class="nav-link" data-text="О компании">О компании</a></li>
+                         
+                        </ul>
+                    </nav>
+                    <button class="btn btn-gradient btn-callback" id="callbackBtn">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Заказать звонок</span>
+                    </button>
+                    <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                        <div class="hamburger">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Услуги -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши услуги</h2>
+                <p class="section-subtitle">Комплексные решения для создания комфортного микроклимата</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Проектирование</h3>
+                    <p>Разработка индивидуальных решений для систем вентиляции и кондиционирования с учетом особенностей объекта</p>
+                    <ul class="service-features">
+                        <li>Тепловые расчеты</li>
+                        <li>Аэродинамические расчеты</li>
+                        <li>3D-визуализация</li>
+                        <li>Разработка документации</li>
+                    </ul>
+                    <button class="btn btn-outline">Подробнее</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Монтаж</h3>
+                    <p>Профессиональная установка климатического оборудования с соблюдением всех норм и стандартов</p>
+                    <ul class="service-features">
+                        <li>Монтаж вентиляции</li>
+                        <li>Установка кондиционеров</li>
+                        <li>Прокладка воздуховодов</li>
+                        <li>Пуско-наладочные работы</li>
+                    </ul>
+                    <button class="btn btn-outline">Подробнее</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Обслуживание</h3>
+                    <p>Комплексное техническое обслуживание климатических систем для бесперебойной работы</p>
+                    <ul class="service-features">
+                        <li>Чистка и дезинфекция</li>
+                        <li>Замена фильтров</li>
+                        <li>Диагностика оборудования</li>
+                        <li>Ремонтные работы</li>
+                    </ul>
+                    <button class="btn btn-outline">Подробнее</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Поставка оборудования</h3>
+                    <p>Официальные поставки климатического оборудования от ведущих мировых производителей</p>
+                    <ul class="service-features">
+                        <li>Подбор оборудования</li>
+                        <li>Доставка по всей России</li>
+                        <li>Гарантия от производителя</li>
+                        <li>Складские программы</li>
+                    </ul>
+                    <button class="btn btn-outline">Подробнее</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <h3>Дымоудаление</h3>
+                    <p>Проектирование и монтаж систем противодымной защиты для обеспечения безопасности</p>
+                    <ul class="service-features">
+                        <li>Расчет систем дымоудаления</li>
+                        <li>Монтаж вентиляторов</li>
+                        <li>Установка клапанов</li>
+                        <li>Автоматизация систем</li>
+                    </ul>
+                    <button class="btn btn-outline">Подробнее</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <h3>Автоматизация</h3>
+                    <p>Интеллектуальные системы управления климатом для повышения эффективности и комфорта</p>
+                    <ul class="service-features">
+                        <li>Умное управление</li>
+                        <li>Дистанционный контроль</li>
+                        <li>Энергосберегающие решения</li>
+                        <li>Интеграция с системами "Умный дом"</li>
+                    </ul>
+                    <button class="btn btn-outline">Подробнее</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как мы работаем -->
+    <section class="work-process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Как мы работаем</h2>
+                <p class="section-subtitle">Прозрачный процесс сотрудничества от заявки до сдачи объекта</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Заявка</h3>
+                    <p>Оставляете заявку на сайте или по телефону</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Консультация</h3>
+                    <p>Наш специалист связывается с вами для уточнения деталей</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Выезд специалиста</h3>
+                    <p>Осмотр объекта и технические замеры</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Проектирование</h3>
+                    <p>Разработка индивидуального решения</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h3>Договор</h3>
+                    <p>Согласование условий и подписание договора</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <h3>Реализация</h3>
+                    <p>Поставка оборудования и выполнение работ</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">7</div>
+                    <h3>Сдача объекта</h3>
+                    <p>Тестирование системы и подписание актов</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">8</div>
+                    <h3>Гарантия</h3>
+                    <p>Сервисное обслуживание в течение гарантийного срока</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма заявки -->
+    <section class="request-section">
+        <div class="container">
+            <div class="request-content">
+                <div class="request-text">
+                    <h2>Оставьте заявку на бесплатный расчет</h2>
+                    <p>Наш специалист свяжется с вами в течение 15 минут для уточнения деталей и подготовки коммерческого предложения</p>
+                    <div class="request-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Бесплатный выезд специалиста</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Индивидуальный расчет стоимости</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Гарантия лучшей цены</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="request-form">
+                    <h3>Заполните форму</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="" disabled selected>Выберите услугу</option>
+                            <option value="project">Проектирование</option>
+                            <option value="installation">Монтаж</option>
+                            <option value="service">Обслуживание</option>
+                            <option value="equipment">Поставка оборудования</option>
+                            <option value="smoke">Дымоудаление</option>
+                            <option value="automation">Автоматизация</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-gradient">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <img src="images/logo-white.png" alt="Аэротехника">
+                    </div>
+                    <p>Лидер в области климатических решений с 2010 года. Мы создаем комфорт и безопасность для вашего бизнеса и дома.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col footer-menu">
+                    <h3>Меню</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="projects.html">Проекты</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-contacts">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>г. Москва, ул. Климатическая, 15</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>8 (800) 123-45-67</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@aeroteh.ru</span>
+                        </li>
+                        <li>
+                            <i class="far fa-clock"></i>
+                            <span>Пн-Пт: 9:00-18:00</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col footer-newsletter">
+                    <h3>Подписка</h3>
+                    <p>Подпишитесь на рассылку и получайте первыми информацию о новинках и акциях</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" placeholder="Ваш email" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">© 2023 Аэротехника. Все права защищены.</div>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <div class="modal-close-btn">
+                <i class="fas fa-times"></i>
+            </div>
+            <div class="auth-modal-container">
+                <div class="auth-modal-left">
+                    <div class="auth-logo">
+                        <img src="images/logo-white.png" alt="Аэротехника">
+                    </div>
+                    <h3>Добро пожаловать!</h3>
+                    <p>Войдите в свой аккаунт, чтобы получить доступ к персональным скидкам и отслеживать заказы.</p>
+                    <div class="auth-features">
+                        <div class="feature-item">
+                            <i class="fas fa-tag"></i>
+                            <span>Персональные скидки</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Отслеживание заказов</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <span>Избранные товары</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="auth-modal-right">
+                    <div class="auth-tabs">
+                        <button class="auth-tab active" data-tab="login">Вход</button>
+                        <button class="auth-tab" data-tab="register">Регистрация</button>
+                    </div>
+                    <form id="loginForm" class="auth-form active">
+                        <div class="form-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" placeholder="Пароль" required>
+                        </div>
+                        <button type="submit" class="btn btn-gradient">Войти</button>
+                        <div class="auth-footer">
+                            <a href="#" class="switch-tab" data-tab="register">Ещё нет аккаунта? Зарегистрируйтесь</a>
+                        </div>
+                    </form>
+                    <form id="registerForm" class="auth-form">
+                        <div class="form-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" placeholder="Имя" required>
+                        </div>
+                        <div class="form-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" placeholder="Пароль" required>
+                        </div>
+                        <div class="form-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" placeholder="Повторите пароль" required>
+                        </div>
+                        <button type="submit" class="btn btn-gradient">Зарегистрироваться</button>
+                        <div class="auth-footer">
+                            <a href="#" class="switch-tab" data-tab="login">Уже есть аккаунт? Войдите</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal" id="callbackModal">
+        <div class="modal-content">
+            <div class="modal-close-btn">
+                <i class="fas fa-times"></i>
+            </div>
+            <h2 class="modal-title">Заказать звонок</h2>
+            <form class="callback-form">
+                <div class="form-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-phone-alt"></i>
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-clock"></i>
+                    <select>
+                        <option value="" disabled selected>Удобное время</option>
+                        <option value="9-12">9:00 - 12:00</option>
+                        <option value="12-15">12:00 - 15:00</option>
+                        <option value="15-18">15:00 - 18:00</option>
+                        <option value="18-21">18:00 - 21:00</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-gradient">Заказать звонок</button>
+            </form>
+        </div>
+    </div>
+    
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-close-btn">
+                <i class="fas fa-times"></i>
+            </div>
+            <h2 class="modal-title">Ваша корзина</h2>
+            <div class="cart-content">
+                <div class="cart-items" id="cartItems">
+                    <!-- Товары будут добавлены через JavaScript -->
+                </div>
+                <div class="cart-summary" id="cartSummary">
+                    <div class="summary-row">
+                        <span>Товары:</span>
+                        <span class="subtotal-price">0 ₽</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Доставка:</span>
+                        <span>Бесплатно</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Итого:</span>
+                        <span class="total-price">0 ₽</span>
+                    </div>
+                    <button class="btn btn-gradient btn-checkout">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
